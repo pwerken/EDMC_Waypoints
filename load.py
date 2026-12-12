@@ -62,3 +62,10 @@ def journal_entry(
         this.module.star_pos(entry.get('Route', [{}])[0].get('StarPos'))
     else:
         this.module.star_pos(entry.get('StarPos'))
+
+    if entry['event'] == 'SendText':
+        match entry['Message']:
+            case '!wp next':
+                this.module.reached(this.module.next())
+            case '!wp clear':
+                this.module.clear()

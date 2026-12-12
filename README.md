@@ -25,6 +25,13 @@ destination and copies its name to your clipboard.
 
 You can left-click the system name to manually copy it to the clipboard again.
 
+### Local chat commands
+
+Send the following commands in Elite Dangerous local chat:
+
+- `!wp next` skips the current waypoint.
+- `!wp clear` unloads the route.
+
 ## Route CSV format
 
 The route must be saved as CSV file. Lines starting with # and empty lines are
